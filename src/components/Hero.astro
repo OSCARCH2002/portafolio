@@ -1,0 +1,48 @@
+---
+// Hero section with terminal interface
+---
+
+<section id="home" class="section-padding">
+  <div class="container">
+    <div class="hero-terminal">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="red"></span>
+          <span class="yellow"></span>
+          <span class="green"></span>
+        </div>
+        <span class="terminal-title">root@oscar:~/portfolio</span>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-line-output">
+          <span class="highlight-green">➜</span> NOMBRE <span  class="highlight">PORTAFOLIO PERSONAL</span>
+        </div>
+        <div class="terminal-line-output">
+          <span class="highlight-green">➜</span> USUARIO: <span class="highlight">OSCAR CRUZ CHAVEZ</span>
+        </div>
+        <div class="terminal-line-output">
+          <span class="highlight-green">➜</span> CARRERA: <span class="highlight">INGENIERO INFORMÁTICO</span> · <span class="highlight-warning">Front-End Developer</span>
+        </div>
+        <div class="terminal-line-output">
+          <span class="highlight-green">➜</span> EXPERIENCIA: <span class="highlight">INGENIERO INFORMÁTICO CON EXPERIENCIA EN DESARROLLO WEB, SOPORTE TECNICO, REDES Y TELEFONIA</span>
+        </div>
+        <div class="terminal-line-output" style="margin-top: 0.8rem;">
+          <span class="highlight-green">➜</span> <span style="color: var(--text-muted);">COMANDOS DISPONIBLES:</span>
+        </div>
+        <div class="terminal-commands">
+          <span class="cmd-btn" data-target="#experience"><span class="key">[exp]</span> experiencia</span>
+          <span class="cmd-btn" data-target="#skills"><span class="key">[skills]</span> habilidades</span>
+          <span class="cmd-btn" data-target="#projects"><span class="key">[projects]</span> proyectos</span>
+          <span class="cmd-btn" data-target="#education"><span class="key">[edu]</span> formación</span>
+          <span class="cmd-btn" data-target="#contact"><span class="key">[contact]</span> contacto</span>
+          <span class="cmd-btn" id="cmdDownload"><span class="key">[cv]</span> descargar CV</span>
+        </div>
+        <div class="terminal-input-line">
+          <span class="prompt">➜</span>
+          <input type="text" class="cmd-input" id="cmdInput" placeholder="Escribe un comando... escribe 'help' para ayuda" autofocus />
+        </div>
+        <div id="cmdOutput"></div>
+      </div>
+    </div>
+  </div>
+</section>

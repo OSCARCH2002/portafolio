@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+}
+
+const { title = 'OSCAR CRUZ · INGENIERO INFORMÁTICO' } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+
+  <body>
+    <!-- FONDO MATRIX -->
+    <div class="matrix-bg"></div>
+    <div class="scanline"></div>
+    <div class="glitch-overlay"></div>
+
+    <!-- CONTENIDO -->
+    <div class="content">
+      <slot />
+    </div>
+
+    <script>
+      import { setupHeader } from '../scripts/header';
+      import { setupTerminal } from '../scripts/terminal';
+      import { setupScrollAnimations } from '../scripts/animations';
+
+      // Inicializar funcionalidades
+      setupHeader();
+      setupTerminal();
+      setupScrollAnimations();
+
+      console.log('🔥 Portafolio Hacker Profesional cargado.');
+      console.log('💀 Sistema: Terminal Matrix v2.0 - Astro Edition');
+      console.log('💡 Escribe "help" en la terminal para ver los comandos.');
+    </script>
+  </body>
+</html>

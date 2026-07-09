@@ -1,0 +1,16 @@
+{
+  "name": "portafolio-oscar",
+  "version": "1.0.0",
+  "description": "Portafolio personal de Oscar Cruz - Ingeniero Informático",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "latest"
+  },
+  "devDependencies": {}
+}
